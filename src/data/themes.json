@@ -1,0 +1,112 @@
+{
+  "themes": [
+    {
+      "id": "classic",
+      "name": "经典商务",
+      "colors": {
+        "bgPrimary": "#1a1a2e",
+        "bgSecondary": "#16213e",
+        "bgTertiary": "#0f3460",
+        "cardBack": "#533483",
+        "cardBackPattern": "#e94560",
+        "cardFront": "#ffffff",
+        "cardBorder": "#333333",
+        "textPrimary": "#ffffff",
+        "textSecondary": "#a0a0a0",
+        "accent": "#e94560",
+        "accentSecondary": "#ff6b6b",
+        "success": "#00d26a",
+        "error": "#ff4757",
+        "warning": "#ffa502",
+        "kfc": "#e4002b",
+        "mcdonalds": "#ffc72c",
+        "wallace": "#0066b3",
+        "pickupCode": "#2ed573",
+        "coupon": "#1e90ff",
+        "combo": "#ff6b81"
+      },
+      "font": {
+        "family": "sans-serif",
+        "size": {
+          "title": 36,
+          "subtitle": 24,
+          "cardContent": 28,
+          "cardLabel": 14,
+          "hud": 18
+        }
+      }
+    },
+    {
+      "id": "warm",
+      "name": "温馨暖橙",
+      "colors": {
+        "bgPrimary": "#2c1810",
+        "bgSecondary": "#4a2c2a",
+        "bgTertiary": "#6b3a3a",
+        "cardBack": "#c17817",
+        "cardBackPattern": "#f4a261",
+        "cardFront": "#fff8e7",
+        "cardBorder": "#8b4513",
+        "textPrimary": "#fff8e7",
+        "textSecondary": "#deb887",
+        "accent": "#e76f51",
+        "accentSecondary": "#f4a261",
+        "success": "#2a9d8f",
+        "error": "#d62828",
+        "warning": "#f77f00",
+        "kfc": "#c1121f",
+        "mcdonalds": "#e9c46a",
+        "wallace": "#264653",
+        "pickupCode": "#2a9d8f",
+        "coupon": "#e76f51",
+        "combo": "#f72585"
+      },
+      "font": {
+        "family": "serif",
+        "size": {
+          "title": 36,
+          "subtitle": 24,
+          "cardContent": 28,
+          "cardLabel": 14,
+          "hud": 18
+        }
+      }
+    },
+    {
+      "id": "neon",
+      "name": "赛博霓虹",
+      "colors": {
+        "bgPrimary": "#0d0221",
+        "bgSecondary": "#1a0533",
+        "bgTertiary": "#261447",
+        "cardBack": "#471482",
+        "cardBackPattern": "#f02fc2",
+        "cardFront": "#0f0e17",
+        "cardBorder": "#6060ff",
+        "textPrimary": "#fffffe",
+        "textSecondary": "#a7a9be",
+        "accent": "#f02fc2",
+        "accentSecondary": "#6060ff",
+        "success": "#00ebc7",
+        "error": "#ff5470",
+        "warning": "#ffde59",
+        "kfc": "#ff0044",
+        "mcdonalds": "#ffcc00",
+        "wallace": "#00d4ff",
+        "pickupCode": "#00ff87",
+        "coupon": "#8900f2",
+        "combo": "#ff8906"
+      },
+      "font": {
+        "family": "monospace",
+        "size": {
+          "title": 36,
+          "subtitle": 24,
+          "cardContent": 28,
+          "cardLabel": 14,
+          "hud": 18
+        }
+      }
+    }
+  ]
+}

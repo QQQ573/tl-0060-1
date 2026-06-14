@@ -1,0 +1,115 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "关卡配置 Schema",
+  "type": "object",
+  "required": ["levelId", "levelName", "difficulty", "gridSize", "maxMoves", "pairs"],
+  "properties": {
+    "levelId": {
+      "type": "string",
+      "description": "关卡唯一标识"
+    },
+    "levelName": {
+      "type": "string",
+      "description": "关卡显示名称"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"],
+      "description": "难度等级"
+    },
+    "gridSize": {
+      "type": "object",
+      "required": ["cols", "rows"],
+      "properties": {
+        "cols": { "type": "integer", "minimum": 2, "maximum": 12 },
+        "rows": { "type": "integer", "minimum": 2, "maximum": 8 }
+      }
+    },
+    "maxMoves": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "最大步数限制"
+    },
+    "comboBonusThreshold": {
+      "type": "integer",
+      "default": 3,
+      "description": "连击加分阈值"
+    },
+    "baseScore": {
+      "type": "integer",
+      "default": 100,
+      "description": "配对成功基础分"
+    },
+    "errorPenalty": {
+      "type": "integer",
+      "default": 1,
+      "description": "错误配对扣除步数"
+    },
+    "pairs": {
+      "type": "array",
+      "description": "配对组列表，每组2张卡属于同一订单",
+      "items": {
+        "type": "object",
+        "required": ["pairId", "orderInfo", "cards"],
+        "properties": {
+          "pairId": { "type": "string", "description": "配对组唯一ID" },
+          "orderInfo": {
+            "type": "object",
+            "description": "Mock 订单信息，用于错误提示时显示",
+            "required": ["orderNo", "customerName", "storeName", "orderTime"],
+            "properties": {
+              "orderNo": { "type": "string" },
+              "customerName": { "type": "string" },
+              "storeName": { "type": "string" },
+              "orderTime": { "type": "string" },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "string" },
+                    "qty": { "type": "integer" }
+                  }
+                }
+              }
+            }
+          },
+          "cards": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["cardType", "content", "brand"],
+              "properties": {
+                "cardType": {
+                  "type": "string",
+                  "enum": ["pickupCode", "coupon"],
+                  "description": "卡牌类型：取餐码或优惠券"
+                },
+                "content": {
+                  "type": "string",
+                  "description": "卡牌内容：取餐码数字或券名称"
+                },
+                "brand": {
+                  "type": "string",
+                  "enum": ["kfc", "mcdonalds", "wallace"],
+                  "description": "品牌标识"
+                },
+                "couponType": {
+                  "type": "string",
+                  "enum": ["vGold", "mcGold", "superMember", "douyin7"],
+                  "description": "券类型：V金/麦金/超会/抖音7折"
+                },
+                "hint": {
+                  "type": "string",
+                  "description": "关联提示文字"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

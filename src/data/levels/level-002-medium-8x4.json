@@ -1,0 +1,236 @@
+{
+  "levelId": "L002",
+  "levelName": "进阶挑战",
+  "difficulty": "medium",
+  "gridSize": { "cols": 8, "rows": 4 },
+  "maxMoves": 32,
+  "comboBonusThreshold": 3,
+  "baseScore": 150,
+  "errorPenalty": 2,
+  "pairs": [
+    {
+      "pairId": "P001",
+      "orderInfo": {
+        "orderNo": "KD2026061400101",
+        "customerName": "秦先生",
+        "storeName": "肯德基(环球港店)",
+        "orderTime": "18:05",
+        "items": [{ "name": "香辣鸡翅套餐", "qty": 1 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8846", "brand": "kfc", "hint": "取餐码 8846 ⚠️ 易错" },
+        { "cardType": "coupon", "content": "V金2000", "brand": "kfc", "couponType": "vGold", "hint": "V金订单，不是抖音券" }
+      ]
+    },
+    {
+      "pairId": "P002",
+      "orderInfo": {
+        "orderNo": "KD2026061400102",
+        "customerName": "尤女士",
+        "storeName": "肯德基(豫园店)",
+        "orderTime": "18:12",
+        "items": [{ "name": "超值全家桶", "qty": 1 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8847", "brand": "kfc", "hint": "取餐码 8847（注意不是8846）" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "kfc", "couponType": "douyin7", "hint": "抖音券7折，取餐码是8847不是8846" }
+      ]
+    },
+    {
+      "pairId": "P003",
+      "orderInfo": {
+        "orderNo": "MD2026061400101",
+        "customerName": "许同学",
+        "storeName": "麦当劳(淮海路店)",
+        "orderTime": "18:20",
+        "items": [{ "name": "双层吉士堡套餐", "qty": 2 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8848", "brand": "mcdonalds", "hint": "取餐码 8848" },
+        { "cardType": "coupon", "content": "麦金双倍积分", "brand": "mcdonalds", "couponType": "mcGold", "hint": "麦金会员权益" }
+      ]
+    },
+    {
+      "pairId": "P004",
+      "orderInfo": {
+        "orderNo": "MD2026061400102",
+        "customerName": "何先生",
+        "storeName": "麦当劳(四川北路店)",
+        "orderTime": "18:28",
+        "items": [{ "name": "香芋派", "qty": 3 }, { "name": "可乐大杯", "qty": 2 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "7070", "brand": "mcdonalds", "hint": "取餐码 7070" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "mcdonalds", "couponType": "douyin7", "hint": "抖音7折券，取餐码7070" }
+      ]
+    },
+    {
+      "pairId": "P005",
+      "orderInfo": {
+        "orderNo": "WL2026061400101",
+        "customerName": "吕女士",
+        "storeName": "华莱士(嘉定店)",
+        "orderTime": "18:35",
+        "items": [{ "name": "手扒鸡套餐", "qty": 1 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "9090", "brand": "wallace", "hint": "取餐码 9090" },
+        { "cardType": "coupon", "content": "超会专享价", "brand": "wallace", "couponType": "superMember", "hint": "超会专享订单" }
+      ]
+    },
+    {
+      "pairId": "P006",
+      "orderInfo": {
+        "orderNo": "WL2026061400102",
+        "customerName": "施先生",
+        "storeName": "华莱士(松江店)",
+        "orderTime": "18:42",
+        "items": [{ "name": "招牌炸鸡桶", "qty": 1 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8484", "brand": "wallace", "hint": "取餐码 8484（有84，不是8846）" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "wallace", "couponType": "douyin7", "hint": "抖音7折券，取餐码是8484" }
+      ]
+    },
+    {
+      "pairId": "P007",
+      "orderInfo": {
+        "orderNo": "KD2026061400103",
+        "customerName": "张同学",
+        "storeName": "肯德基(五角场店)",
+        "orderTime": "18:50",
+        "items": [{ "name": "蛋挞礼盒", "qty": 1 }, { "name": "雪顶咖啡", "qty": 2 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "4688", "brand": "kfc", "hint": "取餐码 4688（数字组合与8846一样）" },
+        { "cardType": "coupon", "content": "V金买一送一", "brand": "kfc", "couponType": "vGold", "hint": "V金权益，取餐码不是8846是4688" }
+      ]
+    },
+    {
+      "pairId": "P008",
+      "orderInfo": {
+        "orderNo": "MD2026061400103",
+        "customerName": "孔女士",
+        "storeName": "麦当劳(日月光店)",
+        "orderTime": "18:58",
+        "items": [{ "name": "经典麦辣鸡腿堡", "qty": 4 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "6868", "brand": "mcdonalds", "hint": "取餐码 6868" },
+        { "cardType": "coupon", "content": "麦金免费咖啡", "brand": "mcdonalds", "couponType": "mcGold", "hint": "麦金权益" }
+      ]
+    },
+    {
+      "pairId": "P009",
+      "orderInfo": {
+        "orderNo": "WL2026061400103",
+        "customerName": "曹先生",
+        "storeName": "华莱士(青浦店)",
+        "orderTime": "19:05",
+        "items": [{ "name": "双人分享餐", "qty": 1 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "1122", "brand": "wallace", "hint": "取餐码 1122" },
+        { "cardType": "coupon", "content": "超会满减", "brand": "wallace", "couponType": "superMember", "hint": "超会满减优惠" }
+      ]
+    },
+    {
+      "pairId": "P010",
+      "orderInfo": {
+        "orderNo": "KD2026061400104",
+        "customerName": "严女士",
+        "storeName": "肯德基(大宁店)",
+        "orderTime": "19:12",
+        "items": [{ "name": "培根蘑菇鸡肉饭", "qty": 2 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "3344", "brand": "kfc", "hint": "取餐码 3344" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "kfc", "couponType": "douyin7", "hint": "抖音7折，取餐码3344非8846" }
+      ]
+    },
+    {
+      "pairId": "P011",
+      "orderInfo": {
+        "orderNo": "MD2026061400104",
+        "customerName": "华同学",
+        "storeName": "麦当劳(长泰店)",
+        "orderTime": "19:20",
+        "items": [{ "name": "薯条大份", "qty": 2 }, { "name": "麦旋风", "qty": 2 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "5566", "brand": "mcdonalds", "hint": "取餐码 5566" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "mcdonalds", "couponType": "douyin7", "hint": "抖音7折订单" }
+      ]
+    },
+    {
+      "pairId": "P012",
+      "orderInfo": {
+        "orderNo": "WL2026061400104",
+        "customerName": "金先生",
+        "storeName": "华莱士(南汇店)",
+        "orderTime": "19:28",
+        "items": [{ "name": "香辣鸡腿堡", "qty": 5 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8846", "brand": "wallace", "hint": "取餐码 8846 ⚠️ 华莱士也有8846" },
+        { "cardType": "coupon", "content": "超会赠饮", "brand": "wallace", "couponType": "superMember", "hint": "华莱士超会，不是抖音券" }
+      ]
+    },
+    {
+      "pairId": "P013",
+      "orderInfo": {
+        "orderNo": "KD2026061400105",
+        "customerName": "魏女士",
+        "storeName": "肯德基(金桥店)",
+        "orderTime": "19:35",
+        "items": [{ "name": "新奥尔良烤鸡腿堡", "qty": 3 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8686", "brand": "kfc", "hint": "取餐码 8686" },
+        { "cardType": "coupon", "content": "V金3000", "brand": "kfc", "couponType": "vGold", "hint": "大额V金抵扣" }
+      ]
+    },
+    {
+      "pairId": "P014",
+      "orderInfo": {
+        "orderNo": "MD2026061400105",
+        "customerName": "陶先生",
+        "storeName": "麦当劳(浦东机场店)",
+        "orderTime": "19:42",
+        "items": [{ "name": "麦趣鸡盒", "qty": 1 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "9999", "brand": "mcdonalds", "hint": "取餐码 9999" },
+        { "cardType": "coupon", "content": "麦金专属套餐", "brand": "mcdonalds", "couponType": "mcGold", "hint": "麦金会员专享" }
+      ]
+    },
+    {
+      "pairId": "P015",
+      "orderInfo": {
+        "orderNo": "WL2026061400105",
+        "customerName": "姜同学",
+        "storeName": "华莱士(奉贤店)",
+        "orderTime": "19:50",
+        "items": [{ "name": "脆皮炸鸡", "qty": 2 }, { "name": "骨肉相连", "qty": 3 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "7878", "brand": "wallace", "hint": "取餐码 7878" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "wallace", "couponType": "douyin7", "hint": "抖音7折券，取餐码7878" }
+      ]
+    },
+    {
+      "pairId": "P016",
+      "orderInfo": {
+        "orderNo": "KD2026061400106",
+        "customerName": "戚女士",
+        "storeName": "肯德基(东方明珠店)",
+        "orderTime": "19:58",
+        "items": [{ "name": "欢享全家桶", "qty": 1 }, { "name": "葡式蛋挞", "qty": 6 }]
+      },
+      "cards": [
+        { "cardType": "pickupCode", "content": "8846", "brand": "kfc", "hint": "取餐码 8846 ⚠️ 重点训练项" },
+        { "cardType": "coupon", "content": "抖音7折", "brand": "kfc", "couponType": "douyin7", "hint": "⚠️ 关键区分：抖音7折对应KFC取餐码8846" }
+      ]
+    }
+  ]
+}

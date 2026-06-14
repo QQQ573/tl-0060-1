@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  memory-game:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: order-match-memory-game
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - game-network
+
+  dev-server:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: order-match-dev-server
+    profiles:
+      - dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./src:/app/src
+      - ./package.json:/app/package.json
+      - ./webpack.config.js:/app/webpack.config.js
+    environment:
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+    command: npm run dev
+    networks:
+      - game-network
+
+networks:
+  game-network:
+    driver: bridge
